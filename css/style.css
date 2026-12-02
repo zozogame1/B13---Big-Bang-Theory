@@ -1,14 +1,14 @@
 @font-face {
     font-family: "Anton";
-    src: url("polices/anton-regular-webfont.woff2") format("woff2"),
-         url("polices/anton-regular-webfont.woff") format("woff");
+    src: url("../fonts/anton-regular-webfont.woff2") format("woff2"),
+         url("../fonts/anton-regular-webfont.woff") format("woff");
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: "Roboto";
-    src: url("polices/roboto-v51-latin-700.woff2") format("woff2"),
-         url("polices/roboto-v51-latin-700.woff") format("woff");
+    src: url("../fonts/roboto-v51-latin-700.woff2") format("woff2"),
+         url("../fonts/roboto-v51-latin-700.woff") format("woff");
     font-weight: 100 900;
     font-style: normal;
 }
