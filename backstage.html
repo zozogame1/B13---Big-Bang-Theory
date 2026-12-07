@@ -1,34 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <title>Backstage</title>
     <link rel="stylesheet" type="text/css" href="css/style.css">
+    <style type="text/css">
+        article, p {
+            margin: 0.5em;
+            padding: 0.25em;
+            border-radius: 0.5em;
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            align-content: flex-start;
+        }
+        em, p{
+            justify-content: center;
+
+        }
+        article {
+            background-color: white;
+            flex-wrap: wrap;
+        }
+
+        article img {
+            width: 100px;
+            font-size: 12px;
+        }
+        p{
+            font-size: 0.5em;
+        }
+
+        #art1, #art2, #art3, #art4, #art5, #art6 {
+            height: 6em;
+        }
+
+        /*------------------------------------------------------------------*/
+        /*                       POSITIONNEMENT FLEX                        */
+        /*------------------------------------------------------------------*/
+        section {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            flex-direction: column;
+            
+        }
+    </style>
 </head>
 <body>
     <header>
         <a href="index.html">
-            <img src="images/Accueil.png">
-            Accueil
+            <img src="images/Accueil.png" alt="Accueil"> Accueil
         </a>
         <a href="saisons.html">
-            <img src="images/Saisons.png" >
-            Saisons
+            <img src="images/Saisons.png" alt="Saisons"> Saisons
         </a>
         <a href="avis.html">
-            <img src="images/Avis.png" >
-            Avis
+            <img src="images/Avis.png" alt="Avis"> Avis
         </a>
         <a href="saison_11.html">
-            <img src="images/Details.png" >
-            Détails
-        </a href="index.html">
+            <img src="images/Details.png" alt="Détails"> Détails
+        </a>
         <a href="backstage.html">
-            <img src="images/Backstage.png" >
+            <img src="images/Backstage.png" alt="Backstage">
         </a>
     </header>
+
     <main>
-        <!--Travaillez !-->
+        <section>
+            <article id="art1">
+                <img src="images/Saison1.jpg" alt="Saison 1">
+                 <p>
+                    <em>Saison 1 et Saison 2</em>
+               
+                    La rencontre avec Penny, la nouvelle voisine,<br>
+                    quand Leonard et Sheldon lui proposent de<br>
+                    prendre une douche chez eux.<br>
+                    <br>
+                    Bazinga ! La phrase culte de Sheldon, quand<br>
+                    il révèle qu'il vient de faire une blague.
+                </p>
+                
+                <img src="images/Saison2.jpg" alt="Saison 2">
+            </article>
+
+            <article id="art2">
+                <img src="images/Saison3.jpg" alt="Saison 3">
+                
+                <p>
+                    <em>Saison 3 et Saison 4</em>
+
+                    La vengeance de Sheldon contre<br>
+                    Kripke, en humiliant son rival pendant<br>
+                    son interview radio.<br>
+                    <br>
+                    Howard révèle aux autres qu'il va<br>
+                    demander Bernadette en mariage.
+                </p>
+                <img src="images/Saison4.jpg" alt="Saison 4">
+            </article>
+
+            <article id="art3">
+                <img src="images/Saison5.jpg" alt="Saison 5">
+                
+                <p>
+                    <em>Saison 5 et Saison 6</em>
+
+                    Sheldon, l'admirateur de Stephen<br>
+                    Hawking, enfin face à son idole.<br>
+                    <br>
+                    Amy et Penny écrasent Sheldon<br>
+                    et Leonard au Pictionary.
+                </p>
+                <img src="images/Saison6.jpg" alt="Saison 6">
+            </article>
+
+            <article id="art4">
+                <img src="images/Saison7.jpg" alt="Saison 7">
+                
+                <p>
+                    <em>Saison 7 et Saison 8</em>
+
+                    Sheldon prend une décision sous<br>
+                    pression, littéralement.<br>
+                    <br>
+                    Sheldon est perdu en Arizona, sans<br>
+                    pantalon, et appelle Leonard à la<br>
+                    rescousse.
+                </p>
+                <img src="images/Saison8.jpg" alt="Saison 8">
+            </article>
+
+            <article id="art5">
+                <img src="images/Saison9.jpg" alt="Saison 9">
+                
+                <p>
+                    <em>Saison 9 et Saison 10</em>
+
+                    Sheldon et Amy se retrouvent après une<br>
+                    longue séparation.<br>
+                    <br>
+                    Howard et Bernadette présentent leur bébé<br>
+                    à leurs amis, puis Sheldon prend<br>
+                    l'avion pour aller demander Amy en<br>
+                    mariage au New Jersey.
+                </p>
+                <img src="images/Saison10.jpg" alt="Saison 10">
+            </article>
+
+            <article id="art6">
+                <img src="images/Saison11.jpeg" alt="Saison 11">
+                
+                <p>
+                    <em>Saison 11 et Saison 12</em>
+
+                    Sheldon et Amy se marient dans le final<br>
+                    de la saison.<br>
+                    <br>
+                    Sheldon et Amy reçoivent le prix Nobel de<br>
+                    physique à Stockholm.
+                </p>
+                <img src="images/Saison12.png" alt="Saison 12">
+            </article>
+        </section>
     </main>
 </body>
 </html>
