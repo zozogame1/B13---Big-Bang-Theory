@@ -1,3 +1,4 @@
+/*Polices*/
 @font-face {
     font-family: "Anton";
     src: url("../fonts/anton-regular-webfont.woff2") format("woff2"),
@@ -14,6 +15,7 @@
     font-style: normal;
 }
 
+/*Proprietes communes a toutes les pages du site*/
 body {
     background-color: #003F73;
     margin: 0;
@@ -25,10 +27,11 @@ header {
     background-color: #B61212;
     box-shadow: 0 0 0 0.05em #EDEB11 inset;
     padding: 0.05em;
-    height: 2.25em;
+    min-height: 2.25em;
     display: flex;
     justify-content: space-around;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 header > a {
@@ -61,3 +64,83 @@ p{
 article > h1, article > h2, article > p  {
     color: #000000;
 }
+
+
+/*Proprietes specifique a chaque pages*/
+
+
+/*Page avis.html*/
+#Avis {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+/*Proprietes du texte*/
+#Avis h1 {
+    width: 100%;
+    text-align: center;
+}
+
+#Avis article h2{
+    min-width: 33%;
+    text-align: center;
+    align-content: center;
+}
+
+#Avis article p{
+    text-align: center;
+    align-content: center;
+}
+
+/*Proprietes des bulles*/
+#Avis article{
+    position: relative; /*Pour qu'article soit le dernier ancetre positionne des triangle*/
+    box-sizing: border-box;
+    width: 45%;
+    border-radius: 2em;
+    display: flex;
+    overflow-wrap: anywhere;
+}
+
+#Avis article:nth-child(2) {
+    background-color: #bf3d05;
+    margin-bottom: 5em;
+}
+
+#Avis article:nth-child(3) {
+    background-color: #5b972c;
+    margin-top: 5em;
+}
+
+#Avis article:nth-child(4) {
+    background-color: #8623a1;
+    margin-bottom: 5em;
+}
+
+#Avis article:nth-child(5) {
+    background-color: #edeb11;
+    margin-top: 5em;
+}
+
+/*Proprietes des triangles*/
+#Avis article::after { /*La pseudo-classe ::after creer un nouvel element apres un element pere*/
+    position: absolute; /*Positionnement par rapport au dernier ancetre positionne (ici article)*/
+    content: "";
+    top: 99%; 
+    width: 6em;
+    height: 5em;
+    background-color: inherit;
+    clip-path: polygon(0 0, 100% 0, 50% 100%); 
+    /*Modifie la forme de l'element en definissant les coordonnes des angles d'un polygone*/
+}
+
+#Avis article:nth-child(2)::after, #Avis article:nth-child(4)::after {
+    right: 60%;
+}
+
+#Avis article:nth-child(3)::after, #Avis article:nth-child(5)::after {
+    left: 60%;
+}
+
+
