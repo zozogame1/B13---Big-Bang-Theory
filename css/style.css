@@ -93,6 +93,17 @@ article > h1, article > h2, article > p  {
     align-content: center;
 }
 
+#Avis article h2 p {
+    color: inherit;
+    font-size: 0;
+    font-family: 'Roboto', sans-serif;
+    transition: all .1s ease-in-out;
+}
+
+#Avis article:hover h2 p{
+    font-size: 60%;
+}
+
 /*Proprietes des bulles*/
 #Avis article{
     position: relative; /*Pour qu'article soit le dernier ancetre positionne des triangle*/
@@ -101,32 +112,51 @@ article > h1, article > h2, article > p  {
     border-radius: 2em;
     display: flex;
     overflow-wrap: anywhere;
+    min-height: 20em;
 }
+
 
 #Avis article:nth-child(2) {
     background-color: #bf3d05;
     margin-bottom: 5em;
+    margin-top: 1em;
+    transition: all .1s ease-in-out;
 }
 
 #Avis article:nth-child(3) {
     background-color: #5b972c;
+    margin-bottom: 1em;
     margin-top: 5em;
+    transition: all .1s ease-in-out;
 }
 
 #Avis article:nth-child(4) {
     background-color: #8623a1;
     margin-bottom: 5em;
+    margin-top: 1em;
+    transition: all .1s ease-in-out;
 }
 
 #Avis article:nth-child(5) {
     background-color: #edeb11;
+    margin-bottom: 1em;
     margin-top: 5em;
+    transition: all .1s ease-in-out;
+}
+
+#Avis article:nth-child(2):hover, #Avis article:nth-child(4):hover{
+    margin-bottom: 1em;
+}
+
+#Avis article:nth-child(3):hover, #Avis article:nth-child(5):hover {
+    margin-top: 1em;
 }
 
 /*Proprietes des triangles*/
 #Avis article::after { /*La pseudo-classe ::after creer un nouvel element apres un element pere*/
     position: absolute; /*Positionnement par rapport au dernier ancetre positionne (ici article)*/
     content: "";
+    transition: all .1s ease-in-out;
     top: 99%; 
     width: 6em;
     height: 5em;
@@ -143,4 +173,7 @@ article > h1, article > h2, article > p  {
     left: 60%;
 }
 
+#Avis article:hover::after {
+    clip-path: polygon(0 0, 100% 0, 50% 0);
+}
 
