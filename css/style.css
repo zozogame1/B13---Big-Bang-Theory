@@ -67,7 +67,23 @@ article > h1, article > h2, article > p  {
 
 
 /*Proprietes specifique a chaque pages*/
+/*Page Acceuil.html la plus importante évidemment*/
+#Accueil {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
 
+}
+
+#Accueil section {
+    align-content: space-around;
+    align-items: center;
+}
+
+#Accueil section h1 {
+    text-align: center;
+}
 
 /*Page avis.html*/
 #Avis {
