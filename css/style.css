@@ -177,3 +177,25 @@ article > h1, article > h2, article > p  {
     clip-path: polygon(0 0, 100% 0, 50% 0);
 }
 
+#saisons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
+    align-content: stretch;
+    align-items: stretch;
+    text-align: center;
+}
+
+#Saison11 h2{
+    color: #edeb11;
+}
+
+#Saison11 img {
+    transition: all 0.5s ease 0.1s;
+}
+
+#Saison11 img:hover {
+    transform: scale(1.25);
+}
