@@ -204,6 +204,14 @@ article > h1, article > h2, article > p  {
     text-align: center;
 }
 
+#saisons #Saison_11 img {
+    transition: all 0.5s ease 0.1s;
+}
+
+#saisons #Saison_11 img:hover {
+    transform: scale(1.25);
+}
+
 /*Page saison_11.html*/
 #Saison11 {
     display: grid;
@@ -341,4 +349,51 @@ article > h1, article > h2, article > p  {
     border-bottom-left-radius: 1.8em;
     border-bottom-right-radius: 1.8em;
     padding-bottom: 1.2em;
+}
+
+/* Page Backstage.html */
+
+#backstage section{
+    margin: 0.5em;
+    padding: 0.25em;
+    border-radius: 90px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+#backstage article{
+    background-color: white;
+    margin: 0.5em;
+    padding: 0.25em;
+    border-radius: 150px;
+    display: flex;
+    flex-wrap: wrap;
+}
+#backstage article{
+    margin: 15px;
+    padding: 0;
+    gap: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    transition: transform 0.5s ease;
+}
+#backstage article:hover {
+    transform: scale(1.1);
+}
+#backstage article img{
+    margin: 5px;
+    padding: 10px;
+    border-radius: 50%;
+}
+#backstage article, p{
+    font-size: 17px;
+    align-self: center;
+    justify-content: center;
+    column-gap: 10px;
+}
+#backstage em, b{
+    font-size: 24px;
+    justify-content: center;
+    display: block; 
+    text-align: center;
 }
