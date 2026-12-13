@@ -15,6 +15,7 @@
     font-style: normal;
 }
 
+
 /*Proprietes communes a toutes les pages du site*/
 body {
     background-color: #003F73;
@@ -67,21 +68,27 @@ article > h1, article > h2, article > p  {
 
 
 /*Proprietes specifique a chaque pages*/
-/*Page Acceuil.html la plus importante évidemment*/
+
+/*Page Accueil.html*/
 #Accueil {
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
     justify-content: space-around;
-
+    align-items: center;
 }
 
 #Accueil section {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
     align-content: space-around;
     align-items: center;
 }
 
-#Accueil section h1 {
+#Accueil section:last-child {
+    display: flex;
+    align-items: center;
     text-align: center;
 }
 
@@ -91,7 +98,6 @@ article > h1, article > h2, article > p  {
     flex-wrap: wrap;
     justify-content: space-around;
 }
-
 /*Proprietes du texte*/
 #Avis h1 {
     width: 100%;
@@ -104,22 +110,24 @@ article > h1, article > h2, article > p  {
     align-content: center;
 }
 
-#Avis article p{
+#Avis article p, #Avis article h2 span{
     text-align: center;
     align-content: center;
 }
 
-#Avis article h2 p {
+#Avis article h2 span {
+    min-width: 0;
+    display: inline-block;
     color: inherit;
     font-size: 0;
     font-family: 'Roboto', sans-serif;
-    transition: all .1s ease-in-out;
+    transition: all .1s step-end;
 }
 
-#Avis article:hover h2 p{
+#Avis article:hover h2 span{
+    min-width: 100%;
     font-size: 60%;
 }
-
 /*Proprietes des bulles*/
 #Avis article{
     position: relative; /*Pour qu'article soit le dernier ancetre positionne des triangle*/
@@ -130,7 +138,6 @@ article > h1, article > h2, article > p  {
     overflow-wrap: anywhere;
     min-height: 20em;
 }
-
 
 #Avis article:nth-child(2) {
     background-color: #bf3d05;
@@ -167,7 +174,6 @@ article > h1, article > h2, article > p  {
 #Avis article:nth-child(3):hover, #Avis article:nth-child(5):hover {
     margin-top: 1em;
 }
-
 /*Proprietes des triangles*/
 #Avis article::after { /*La pseudo-classe ::after creer un nouvel element apres un element pere*/
     position: absolute; /*Positionnement par rapport au dernier ancetre positionne (ici article)*/
@@ -193,6 +199,7 @@ article > h1, article > h2, article > p  {
     clip-path: polygon(0 0, 100% 0, 50% 0);
 }
 
+/*Page saisons.html*/
 #saisons {
     display: flex;
     flex-direction: row;
@@ -204,11 +211,11 @@ article > h1, article > h2, article > p  {
     text-align: center;
 }
 
-#saisons #Saison_11 img {
+#saisons section:nth-child(11) img {
     transition: all 0.5s ease 0.1s;
 }
 
-#saisons #Saison_11 img:hover {
+#saisons section:nth-child(11) img:hover {
     transform: scale(1.25);
 }
 
@@ -244,38 +251,37 @@ article > h1, article > h2, article > p  {
     margin-top: 0.2em;
 }
 
-#Saison11 #a_retenir h2 {
+#Saison11 section:last-child h2 {
     margin-bottom: 0.48em;
 }
 
-#Saison11 #ep_fars article > p {
+#Saison11 section:first-child article > p {
     margin-top: 0;
     margin-bottom: 0.5em;
 }
 
-#Saison11 #ep_fars figcaption {
+#Saison11 section:first-child figcaption {
     font-family: 'Roboto', sans-serif;
     font-size: 1.5em;
     color: #000000;
     line-height: 1.3;
 }
 
-#Saison11 #a_retenir p:first-child {
+#Saison11 section:last-child p:first-child {
     text-decoration: underline;
     margin-top: 0;
     margin-bottom: 0.3em;
 }
 
-#Saison11 #a_retenir p:last-child {
+#Saison11 section:last-child p:last-child {
     line-height: 1.3;
     margin-top: 0;
     margin-bottom: 1em;
 }
 
-#Saison11 #a_retenir article:last-of-type p:last-child {
+#Saison11 section:last-child article:last-of-type p:last-child {
     margin-bottom: 0;
 }
-
 /*Proprietes des images*/
 #Saison11 > img {
     grid-row: 1;
@@ -289,70 +295,68 @@ article > h1, article > h2, article > p  {
     transform: scale(1.25);
 }
 
-#Saison11 #ep_fars img {
+#Saison11 section:first-child img {
     width: 42%;
     flex-shrink: 0;
     border-radius: 0.2em;
     transition: all 0.3s ease;
 }
 
-#Saison11 #ep_fars img:hover {
+#Saison11 section:first-child img:hover {
     transform: scale(1.037);
 }
-
 /*Proprietes des bulles*/
-#Saison11 #ep_fars {
+#Saison11 section:first-child {
     grid-column: 1;
     gap: 1.2em;
 }
 
-#Saison11 #ep_fars article {
+#Saison11 section:first-child article {
     border-radius: 1.5em;
     padding: 0.9em 1.1em;
 }
 
-#Saison11 #ep_fars figure {
+#Saison11 section:first-child figure {
     display: flex;
     align-items: flex-start;
     gap: 0.8em;
     margin: 0;
 }
 
-#Saison11 #ep1 {
+#Saison11 section:first-child article:nth-child(2) {
     background-color: #bf3d05;
 }
 
-#Saison11 #ep2 {
+#Saison11 section:first-child article:nth-child(3) {
     background-color: #edeb11;
 }
 
-#Saison11 #ep3 {
+#Saison11 section:first-child article:nth-child(4) {
     background-color: #8623a1;
 }
 
-#Saison11 #a_retenir {
+#Saison11 section:last-child {
     grid-column: 3;
 }
 
-#Saison11 #a_retenir article {
+#Saison11 section:last-child article {
     background-color: #5b972c;
     padding: 0 1.4em;
 }
 
-#Saison11 #a_retenir article:first-of-type {
+#Saison11 section:last-child article:first-of-type {
     border-top-left-radius: 1.8em;
     border-top-right-radius: 1.8em;
     padding-top: 1.2em;
 }
 
-#Saison11 #a_retenir article:last-of-type {
+#Saison11 section:last-child article:last-of-type {
     border-bottom-left-radius: 1.8em;
     border-bottom-right-radius: 1.8em;
     padding-bottom: 1.2em;
 }
 
 /* Page Backstage.html */
-
 #backstage section{
     margin: 0.5em;
     padding: 0.25em;
@@ -363,36 +367,34 @@ article > h1, article > h2, article > p  {
 }
 #backstage article{
     background-color: white;
+    width: 48%;
+    min-height: 20em;
     margin: 0.5em;
     padding: 0.25em;
     border-radius: 150px;
     display: flex;
     flex-wrap: wrap;
-}
-#backstage article{
-    margin: 15px;
-    padding: 0;
     gap: 30px;
     display: flex;
     flex-wrap: wrap;
     transition: transform 0.5s ease;
 }
 #backstage article:hover {
-    transform: scale(1.1);
+    transform: scale(1.075);
 }
 #backstage article img{
+    width: 8em;
+    height: 8em;
     margin: 5px;
-    padding: 10px;
+    padding: 5px;
     border-radius: 50%;
+    align-self: center;
 }
 #backstage article, p{
-    font-size: 17px;
     align-self: center;
     justify-content: center;
-    column-gap: 10px;
 }
 #backstage em, b{
-    font-size: 24px;
     justify-content: center;
     display: block; 
     text-align: center;
