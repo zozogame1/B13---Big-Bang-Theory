@@ -219,6 +219,10 @@ article > h1, article > h2, article > p  {
     transform: scale(1.25);
 }
 
+#saisons section:nth-child(11) h2 {
+    color : #edeb11
+}
+
 /*Page saison_11.html*/
 #Saison11 {
     display: grid;
